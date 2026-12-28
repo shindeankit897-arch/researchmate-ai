@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ResearchMate AI
 
 A command-line multi-tool research assistant powered by the OpenAI Responses API.
@@ -79,3 +80,7 @@ researchmate-ai/
 - `.env`, virtual environments, Python bytecode and cache directories are excluded from version control.
 - The calculator parses expressions with Python's AST and permits only explicitly listed arithmetic operations.
 - Wikipedia results are returned as source-linked summaries.
+=======
+# researchmate-ai
+An AI-powered research agent built with Python and OpenAI's Responses API. Features intelligent tool calling, Wikipedia search, calculator integration, and multi-step execution to research questions, retrieve information, and perform tasks autonomously.
+>>>>>>> 4e2923b10a1e7925183fefed9e4a57df5a9fb16e
